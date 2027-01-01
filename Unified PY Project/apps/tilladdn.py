@@ -1,4 +1,5 @@
 from input_helpers import get_integer, get_decimal
+from save import save_output
 
 print("Wellcome to Number Adder till Range (your exponent) \n")
 
@@ -16,6 +17,7 @@ while(i<=num):
 
 print()
 print("Here's your result: ",sum)
+save_output(str(sum))
 
 print()
 print("Done :)\n")

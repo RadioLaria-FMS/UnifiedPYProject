@@ -1,3 +1,5 @@
+from save import save_output
+
 text = input("Enter a string: ")
 vowels = "aeiouAEIOU"
 count = 0
@@ -5,3 +7,4 @@ for char in text:
     if char in vowels:
         count += 1
 print(count)
+save_output(str(count))

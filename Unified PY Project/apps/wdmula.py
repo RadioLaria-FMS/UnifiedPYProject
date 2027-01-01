@@ -1,3 +1,5 @@
+from save import save_output
+
 def get_valid_number():
     while True:
         try:
@@ -66,5 +68,6 @@ while True:
     again = input("\nMultiply another word? (y/n): ").strip().lower()
     if again != "y":
         break
+save_output(output)
 
 input("Press Enter when you're done...")

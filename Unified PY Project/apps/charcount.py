@@ -1,10 +1,12 @@
-char = input("Enter a character: ")
-count = {}
+from save import save_output
 
-for c in char:
-    if c in count:
-        count[c] += 1
-    else:
-        count[c] = 1
+text = input("Enter text: ")
+character = input("Enter a character to count: ")
 
-print(count)
+if len(character) != 1:
+    print("Please enter exactly one character.")
+else:
+    count = text.count(character)
+    result = f"{character}: {count}"
+    print(result)
+    save_output(result)

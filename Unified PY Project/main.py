@@ -27,6 +27,7 @@ commands = {
     "18": "word.py",
     "19": "polindrome.py",
     "20": "addeven_n.py",
+    "21": "charcount.py",
     "100": "about.py",
     "121": "test.py",
 }
@@ -74,6 +75,7 @@ while True:
     print("18. Count words in a sentence")
     print("19. Palindrome checker for a word")
     print("20. Sum of even numbers till your range")
+    print("21. Count a character in text")
     print("100. About this all")
     print("121. Test pygame app")
     print("171. Exit")

@@ -1,12 +1,15 @@
 from input_helpers import get_integer, get_decimal
+from save import save_output
 
 print("Wellcome to word multiplier")
 
 word = str(input("Enter the word(s) you want to multiply: \n"))
-i = get_integer("Enter how much time you want to multiply: ")
+i = get_integer("Enter how much time you want to multiply: ", 1)
 
-for i in range(1,i+1,1):
-    print(word)
+count = i
+output = "\n".join([word] * count)
+print(output)
+save_output(output)
 
 print()
 print("Done:)")

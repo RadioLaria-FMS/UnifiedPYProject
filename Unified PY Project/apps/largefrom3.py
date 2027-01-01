@@ -1,4 +1,5 @@
 from input_helpers import get_integer, get_decimal
+from save import save_output
 
 print("Welcome to large number finder [from 3]")
 
@@ -15,6 +16,7 @@ if c > maximum:
     maximum = c
 
 print("The largest number from", a, ",", b, "and", c, "is", maximum)
+save_output(f"The largest number from {a}, {b} and {c} is {maximum}")
 
 print("Done :)\n")
 
